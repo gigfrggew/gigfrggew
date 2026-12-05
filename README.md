@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=210&section=header&text=Bharath%20B%20Shetty&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20Backend%20%26%20Cloud&descAlignY=58&descSize=17" width="100%" alt="Bharath B Shetty - Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=210&section=header&text=Bharath%20B%20Shetty&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20Backend%20and%20Cloud&descAlignY=58&descSize=17" width="100%" alt="Bharath B Shetty - Full Stack Developer" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=netlify&logoColor=white)](https://bharath44.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/bharathshetty444)
